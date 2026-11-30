@@ -21,7 +21,7 @@ jobs:
         name: Lint, typecheck, and coverage check
         env:
             CI: true
-        runs-on: ${{ vars.USE_GITHUB_RUNNERS == 'true' && 'ubuntu-latest' || 'ephemeral-runner' }}
+        runs-on: ubuntu-latest
         steps:
             - name: Checking out latest commit
               uses: actions/checkout@v5
