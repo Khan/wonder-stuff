@@ -9,7 +9,7 @@ jobs:
     gerald:
         # Skip this workflow on dependabot PRs. Don't re-run if only the title or body changes
         if: github.actor != 'dependabot[bot]' && github.actor != 'dependabot-preview[bot]' && (github.event.action != 'edited' || github.event.changes.base != null)
-        runs-on: ${{ vars.USE_GITHUB_RUNNERS == 'true' && 'ubuntu-latest' || 'ephemeral-runner' }}
+        runs-on: ubuntu-latest
         steps:
             - uses: Khan/actions@gerald-pr-v6
               with:

@@ -20,7 +20,7 @@ jobs:
         name: Gather coverage
         env:
             CI: true
-        runs-on: ${{ vars.USE_GITHUB_RUNNERS == 'true' && 'ubuntu-latest' || 'ephemeral-runner' }}
+        runs-on: ubuntu-latest
         steps:
             - uses: actions/checkout@v5
             - name: Secure Network

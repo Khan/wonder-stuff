@@ -33,7 +33,7 @@ on:
 jobs:
     analyze:
         name: Analyze
-        runs-on: ${{ vars.USE_GITHUB_RUNNERS == 'true' && 'ubuntu-latest' || 'ephemeral-runner' }}
+        runs-on: ubuntu-latest
         permissions:
             actions: read
             contents: read
